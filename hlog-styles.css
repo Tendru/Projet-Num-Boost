@@ -1,0 +1,332 @@
+@import url('https://fonts.googleapis.com/css2?family=Markazi+Text:wght@400..700&display=swap');
+
+html {
+    position: relative;
+    background: url('img/test.png') no-repeat fixed;
+    background-position: center;
+    background-size: cover;
+    background-color: black;
+    min-height: 100%;
+}
+
+header {
+    font-size: xx-large;
+    color: aliceblue;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    text-align: center;
+    background-color: rgb(0, 0, 0);
+    border-top: 2px double rgba(0, 0, 0, 0.021);
+    box-shadow: 0px 0px 10px 10px rgb(0, 0, 0);
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+}
+
+body {
+    animation: fadeIn 0.5s ease-in-out;
+    font-family: "Markazi Text", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0 0 70px;
+    padding: 25px;
+}
+
+.abbr {
+    color: rgb(255, 253, 148);
+    text-decoration: none;
+}
+
+h2 {
+    color: aliceblue;
+    pointer-events: none;
+}
+
+.charBtnBlock {
+    display: flex;
+    justify-content: center;
+}
+
+.charBtn {
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+    filter: drop-shadow(0px 5px 10px black);
+    width: 200px;
+    height: 75px;
+    border: none;
+    opacity: 0.95;
+}
+
+.charBtn:hover {
+    transition: 0.4s;
+    opacity: 1;
+    filter: drop-shadow(0px 5px 20px rgb(255, 255, 255));
+}
+
+.imgBtn {
+    background-image: url(img/char_button.png);
+    background-repeat: no-repeat;
+    background-size: 200px 75px;
+    transition: 0.2s ease-out;
+}
+
+
+.btnTitle {
+    pointer-events: none;
+    color: aliceblue;
+    font-family: "Markazi Text", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: xx-large;
+    padding-top: 15px;
+    transition: linear 0.2s ease 0.3s;
+}
+
+.textbtn {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    height: 30px;
+    margin-bottom: 700px;
+}
+
+.hidden {
+    display: none;
+}
+
+.visible {
+    display: block;
+    opacity: 1;
+}
+
+.fade-in {
+    display: block;
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+}
+
+.fade-out {
+    opacity: 1;
+    animation: fadeOut 1s forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+button {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.homeBtn {
+    display: flex;
+    position: fixed;
+    width: 220px;
+    height: 50px;
+    left: -180px;
+    padding: 5px 15px;
+    margin-top: 50px;
+    transition:  left 0.2s ease-in-out;
+    background-image: url(img/home_button.png);
+    background-size: 190px 50px;
+    background-repeat: no-repeat;
+    border: none;
+    filter: drop-shadow(0px 0px 20px 55px yellow);
+}
+
+.homeBtn:hover {
+    left: -10px;
+}
+
+.HomeTxt {
+    font-family: "Markazi Text", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: x-large;
+    padding: 5px 0px 0px 50px;
+    pointer-events: none;
+}
+
+.bigTitle {
+    text-align: center;
+    background: url('img/Title_bar.png') no-repeat;
+    filter: drop-shadow(0px 5px 10px black);
+    background-position: center;
+    background-size: contain;
+    color: rgb(255, 255, 255);
+    margin-bottom: 50px;
+}
+
+.coreTxt {
+    margin: 0 auto;
+    display: block;
+    max-width: 1100px;
+    border: 0px solid;
+    border-color: rgba(0, 0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.233);
+    background-clip: content-box;
+    backdrop-filter: blur(5px);
+    box-shadow: 0px 0px 10px 10px rgba(0, 0, 0, 0.233);
+}
+
+.charTXT {
+    display: block;
+    max-width: 1100px;
+    background-image: url(img/mon_icon_bar.png);
+    background-size: cover;
+    height: auto;
+    width: auto;
+    border: 5px ridge rgb(87, 43, 26);
+    box-shadow: inset 0px 0px 20px 2px rgba(0, 0, 0, 0.692);
+}
+
+p {
+    padding: 10px;
+    margin: 5px;
+    text-align: left;
+    line-height: 30px;
+    font-size: x-large;
+    color: rgb(255, 255, 255);
+    text-shadow: 0px 1px 10px rgb(0, 0, 0);
+}
+
+.p_char {
+    color: black;
+}
+
+.monBtnBlock {
+    display: flex;
+    justify-content: center;
+    background-image: url(img/mon_icon_bar.png);
+    background-size: cover;
+    margin: auto;
+    width: 600px;
+    height: auto;
+    border: 10px double rgb(87, 43, 26);
+}
+
+.monBtn {
+    display: flex;
+    justify-content: center;
+    margin: 5px;
+    filter: drop-shadow(0px 5px 10px black);
+    width: auto;
+    height: auto;
+    border: none;
+    opacity: 0.95;
+}
+
+.monBtn:hover {
+    transition: 0.1s;
+    opacity: 1;
+    filter: drop-shadow(0px 5px 20px rgb(255, 214, 102));
+}
+
+.monImg {
+    display: block;
+    margin: auto;
+    filter: drop-shadow(0px 0px 5px rgb(0, 0, 0));
+}
+
+.monName{
+    text-align: center;
+    color: aliceblue;
+    background-image: url(img/Monster_title.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: auto;
+    margin-top: 15px;
+    width: 500px;
+    height: auto;
+    filter: drop-shadow(0px 0px 5px rgb(0, 0, 0));
+}
+
+.monAlias{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    background-image: url(img/mon_icon_bar.png);
+    background-size: cover;
+    border: 2px double rgb(87, 43, 26);
+    box-shadow: inset 0px 0px 10px 3px rgba(0, 0, 0, 0.404);
+    color: rgb(0, 0, 0);
+    text-shadow: 0px 1px 5px rgb(255, 255, 255);
+    width: 200px;
+    height: auto;
+    filter: drop-shadow(0px 0px 5px rgb(0, 0, 0));
+
+}
+
+.monTxt {
+    text-align: left;
+    margin: 0 auto;
+    display: block;
+    max-width: 1100px;
+    border: -1px solid rgba(0, 0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.233);
+    backdrop-filter: blur(2px);
+    box-shadow: 0px 0px 5px 15px rgba(0, 0, 0, 0.233);
+    text-shadow: 0px 1px 10px rgb(0, 0, 0);
+}
+
+.Rathian{
+    width: 400px;
+    height: auto;
+
+}
+
+.Reydau {
+    width: 400px;
+    height: auto;
+
+}
+
+.hunterIMG {
+    width: 700px;
+    height: 400px;
+    justify-content: center;
+    border: 5px ridge rgb(87, 43, 26);
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.308);
+}
+
+.palicoIMG {
+    border: 5px ridge rgb(87, 43, 26);
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.308);
+}
+
+.seikretIMG {
+    width: 600px;
+    height: 400px;
+    justify-content: center;
+    border: 5px ridge rgb(87, 43, 26);
+    box-shadow: 0px 0px 10px 5px rgba(0, 0, 0, 0.308);
+}
+
+footer {
+    font-size: x-large;
+    color: aliceblue;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 70px;
+    width: 100%;
+    text-align: left;
+    background-color: rgb(0, 0, 0);
+    border-top: 2px double rgba(0, 0, 0, 0.021);
+    box-shadow: 0px 0px 10px 10px rgb(0, 0, 0);
+    overflow: hidden;
+}

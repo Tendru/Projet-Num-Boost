@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tendru's Hunting Log</title>
+    <meta name="description" content="This is my personal hunting log for Monster Hunter Wilds where i'll share my thoughts on the monsters and world of the game.">
+    <link rel="shortcut icon" href="img/SilvRath.ico">
+    <link rel="stylesheet" href="hlog-styles.css">
+    <script src="js/reveal-btn.js" async></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@400..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                Tendru's Hunting Log
+            </div>
+        </div>
+    </header>
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <div>
+        <button onclick="location.href='index.html'" class="homeBtn sndSlide sndClick"><span class="HomeTxt">Home</span></button>
+    </div>
+
+    <div class="abouttitle" id="abouttitle">
+        <h1 class="bigTitle">The Monsters of the Windwards Plains</h1>
+    </div>
+
+    <div class="monBtnBlock">
+        <button class="sndTrig sndClick monBtn" onclick="showText(1)";sndClick()><span class="btnTitle"><img src="img/72px-MHWilds-Chatacabra_Icon.png" alt=""></span></button>
+        <button class="sndTrig sndClick monBtn" onclick="showText(2);sndClick()"><span class="btnTitle"><img src="img/72px-MHWilds-Quematrice_Icon.png" alt=""></span></button>
+        <button class="sndTrig sndClick monBtn" onclick="showText(3);sndClick()"><span class="btnTitle"><img src="img/72px-MHWilds-Balahara_Icon.png" alt=""></span></button>
+        <button class="sndTrig sndClick monBtn" onclick="showText(4);sndClick()"><span class="btnTitle"><img src="img/72px-MHWilds-Doshaguma_Icon.png" alt=""></span></button>
+        <button class="sndTrig sndClick monBtn" onclick="showText(5);sndClick()"><span class="btnTitle"><img src="img/72px-MHWilds-Rathian_Icon.png" alt=""></span></button>
+        <button class="sndTrig sndClick monBtn" onclick="showText(6);sndClick()"><span class="btnTitle"><img src="img/72px-MHWilds-Rey_Dau_Icon.png" alt=""></span></button>
+        </div>
+    </div>
+    
+    <div class="textbtn">
+        <div id="text1" class="hidden">
+            <img src="img/300px-MHWilds-Chatacabra_Render_001.png" alt="" class="monImg">
+            <div class="monTxtCore">
+                <h1 class="monName">CHATACABRA</h1>
+                <h2 class="monAlias">The Binding Frog</h2>
+                <p class="monTxt">Desert-dwelling amphibians characterized by their enlarged, powerful forelimbs,
+                    <br>
+                     to which they affix ores and stones 
+                    by using a sticky mucus produced in saliva, which is stored on large scutes on the forearms.
+                    <br>
+                    Their stout bodies resemble those of certain Fanged Beasts, and are covered in bluish-green tubecular scales with black patterns.</p>
+            </div>
+        </div>
+        <div id="text2" class="hidden">
+            <img src="img/261px-MHWilds-Quematrice_Render_001.png" alt="" class="monImg">
+            <div class="monTxtCore">
+                <h1 class="monName">QUEMATRICE</h1>
+                <h2 class="monAlias">The Flame Tail Wyvern</h2>
+                <p class="monTxt">Brute Wyverns with disproportionately long tails. They spread a flammable substance which vaporizes quickly, then it ignite it by dragging their tails along the ground.
+                    <br>
+                    <br>
+                    By nature, Quematrice rarely hunt their own prey, and instead scavenge herbivore carrion left behind by other predators. This often leads to confrontations with other, smaller carnivores. </p>
+            </div>
+        </div>
+        <div id="text3" class="hidden">
+            <img src="img/279px-MHWilds-Balahara_Render_001.png" alt="" class="monImg">
+            <div class="monTxtCore">
+                <h1 class="monName">BALAHARA</h1>
+                <h2 class="monAlias">The Sand Sea Wyvern</h2>
+                <p class="monTxt">Desert-dwelling leviathans that build carapaces out of fulgurite formed by lightning strikes.
+                    <br>
+                    They use their flexible skeletons and serpentine bodies to create quicksand traps for unwary prey.
+                    <br>
+                    <br>
+                    Inside their mouths are multiple eye-like sensory organs. The mucus they secret contains luminous bacteria and is believed to aid visibility while they are submerged and other low-light conditions like sandstorms. </p>
+            </div>
+        </div>
+        <div id="text4" class="hidden">
+            <img src="img/300px-MHWilds-Doshaguma_Render_001.png" alt="" class="monImg">
+            <div class="monTxtCore">
+                <h1 class="monName">DOSHAGUMA</h1>
+                <h2 class="monAlias">The Pioneer Beast</h2>
+                <p class="monTxt">Fanged beasts that are sometimes seen traveling in packs.
+                    <br>
+                    Ruggedly built and extremely aggressive, Doshaguma won't hesitate to throw everything they've got at enemies - even other small monsters.
+                    <br>
+                    They have been known to take prey back to their dens, which sometimes leads to violent disputes. </p>
+            </div>
+        </div>
+        <div id="text5" class="hidden">
+            <img src="img/300px-MHWilds-Rathian_Render_001.png" alt="" class="monImg Rathian">
+            <div class="monTxtCore">
+                <h1 class="monName">RATHIAN</h1>
+                <h2 class="monAlias">Queen Of The Land</h2>
+                <p class="monTxt">Fire-breathing female wyverns known as the “Queens of the Land.”
+                    <br>
+                    Their powerful legs and venomous tails make them efficient ground hunters.
+                    <br>
+                    At times, Rathian and Rathalos can be sighted hunting as a couple.
+                    <br>
+                    After laying eggs, Rathian are extremely watchful of their nests. Proceed with extra caution, as a mother will move swiftly to protect her young. </p>
+            </div>
+        </div>
+        <div id="text6" class="hidden">
+            <img src="img/300px-MHWilds-Rey_Dau_Render_001.png" alt="" class="monImg Reydau">
+            <div class="monTxtCore">
+                <h1 class="monName">REY DAU</h1>
+                <h2 class="monAlias">The Bright Thunder Wyvern</h2>
+                <p class="monTxt">The flying wyvern that reigns supreme over the Windward Plains' ecosystem.
+                    <br>
+                    It has adapted to the Sandtide - when it most frequently appears - and is able to store, amplify and discharge the storm's heavy lightning to lethal effect.
+                    <br>
+                    Rey Dau is highly territorial and will attack any and all intruders on sight. The fulgurite against its carapace emits a sound that puts every monster in the region on guard.</p>
+            </div>
+        </div>
+
+    </div>
+
+
+<footer>
+    <p>Copyright Tendru and also Capcom i think idk how copyrights work</p>
+</footer>
